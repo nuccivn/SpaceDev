@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Space developer</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./bootstrap/css/bootstrap.min.css">
+</head>
+
+<body>
+    <!--INICIO MENU-->
+    <header id="header">
+        <a id="logo" href="index.html">
+            <img src="img/img_logospace.jpg" alt="Logo da empresa developer">
+        </a>
+        <nav id="nav">
+            <button aria-label="abrir menu" id="btn-mobile" aria-haspopup="true" aria-controls="menu"
+                aria-expanded="false">
+                <span id="hamburguer"></span>
+            </button>
+            <ul id="menu" role="menu">
+                <li><a class="linkMenu" href="index.html">Home</a></li>
+                <li><a class="linkMenu" href="quemsomos.html" target="_blank">Quem somos</a></li>
+                <li><a class="linkMenu" href="produtos.html" target="_blank">Produtos</a></li>
+                <li><a class="linkMenu" href="videos.html" target="_blank">Vídeos</a></li>
+                <li><a class="linkMenu" href="contato.html" target="_blank">Contato</a></li>
+            </ul>
+        </nav>
+
+    </header>
+    <!-- Fim Menu-->
+
+    <!-- Conteúdo principal -->
+    <main id="conteudo">
+        <!-- Texto Alternativo (mantido para compatibilidade com seu CSS/JS) -->
+        <section aria-label="Texto alternativo" id="hieroglyph"></section>
+
+        <!-- Incio Carousel -->
+        <div id="carouselExampleInterval" class="carousel slide" data-bs-ride="carousel" data-bs-pause="none">
+            <div class="carousel-inner">
+                <div class="carousel-item-active" data-bs-interval="1000">
+                    <img src="./img/imagem1.jpg" class="d-block w-100" alt="Banner 1">
+                </div>
+                <div class="carousel-item-active" data-bs-interval="700">
+                    <img src="./img/imagem2.jpg" class="d-block w-100" alt="Banner 2">
+                </div>
+                <div class="carousel-item-active" data-bs-interval="700">
+                    <img src="./img/imagem3.jpg" class="d-block w-100" alt="Banner 3">
+                </div>
+                <div class="carousel-item-active" data-bs-interval="700">
+                    <img src="./img/imagem4.jpg" class="d-block w-100" alt="Banner 4">
+                </div>
+                <div class="carousel-item-active" data-bs-interval="700">
+                    <img src="./img/imagem5.jpg" class="d-block w-100" alt="Banner 5">
+                </div>
+            </div>
+
+            <button class="carousel-control-prev" data-bs-target="#carouselExampleInterval" type="button"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Anterior</span>
+            </button>
+
+            <button class="carousel-control-next" data-bs-target="#carouselExampleInterval" type="button"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Próximo</span>
+            </button>
+        </div>
+
+        <!-- Fim Carousel -->
+        <!--Inicio Banner-->
+        <section class="section-banner-home" aria-label="Chamada principal">
+            <div class="container-fluid">
+                <div class="row m-0">
+                    <div class="col-12 col-md-6">
+                        <figure>
+                            <img src="./img/banner_principal.png" alt="Banner: Lançamentos de naves espaciais Space-X"
+                                loading="lazy">
+                        </figure>
+                    </div>
+                    <div class="col-12 col-md-6">
+                        <section class="texto-banner d-none d-md-block" aria-label="Mensagem principal">
+                            <h1>Conheça a espaçonave que irá à Marte!</h1>
+                            <p class="d-none d-md-block">
+                                Lorem ipsum dolor sit amet consectetur, adipisicing elit. Eos sint obcaecati dolores,
+                                adipisci, soluta temporibus dolorum deserunt ipsa architecto quidem cumque accusamus
+                                velit
+                                fuga magni accusantium neque nobis. Cumque, possimus?
+                            </p>
+                            <a href="#" aria-label="Saiba mais sobre os Lançamentos">Saiba mais</a>
+                        </section>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Inicio Destaque -->
+        <section class="destaque" aria-label="Coleções de Reliquias">
+            <div class="container">
+                <div class="rol d-flex justify-content-center">
+                    <header class="col-12">
+                        <h2>Conheça diversas galaxias inexploradas!</h2>
+                        <p>
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Natus, recusandae! Sit alias omnis
+                            neque aliquid aut! Quaerat repellendus sapiente, eaque magnam veritatis quasi animi repellat
+                            quo
+                            cumque fuga nihil eveniet.
+                        </p>
+                    </header>
+                    <!-- Objeto 1 -->
+                    <div class="col-6 col-md-2 pr-0">
+                        <figure>
+                            <a href="./produtos.html" aria-label="Veja mais de cada galáxia!">
+                                <img src="./img/destaque_1.png" alt="Galáxia Andromeda" width="100%" loading="lazy">
+                            </a>
+                            <figcaption>Galáxia <br> Andromeda | 2026</figcaption>
+                        </figure>
+                    </div>
+                    <!-- Objeto 2 -->
+                    <div class="col-6 col-md-2 pr-0">
+                        <figure>
+                            <a href="./produtos.html" aria-label="Veja mais de cada galáxia!">
+                                <img src="./img/destaque_1.png" alt="Galáxia Andromeda" width="100%" loading="lazy">
+                            </a>
+                            <figcaption>Galáxia <br> Andromeda | 2026</figcaption>
+                        </figure>
+                    </div>
+                    <!-- Objeto 3 -->
+                    <div class="col-6 col-md-2 pr-0">
+                        <figure>
+                            <a href="./produtos.html" aria-label="Veja mais de cada galáxia!">
+                                <img src="./img/destaque_1.png" alt="Galáxia Andromeda" width="100%" loading="lazy">
+                            </a>
+                            <figcaption>Galáxia <br> Andromeda | 2026</figcaption>
+                        </figure>
+                    </div>
+                    <!-- Objeto 4 -->
+                    <div class="col-6 col-md-2 pr-0">
+                        <figure>
+                            <a href="./produtos.html" aria-label="Veja mais de cada galáxia!">
+                                <img src="./img/destaque_1.png" alt="Galáxia Andromeda" width="100%" loading="lazy">
+                            </a>
+                            <figcaption>Galáxia <br> Andromeda | 2026</figcaption>
+                        </figure>
+                    </div>
+                    <!-- Objeto 5 -->
+                    <div class="col-6 col-md-2 pr-0">
+                        <figure>
+                            <a href="./produtos.html" aria-label="Veja mais de cada galáxia!">
+                                <img src="./img/destaque_1.png" alt="Galáxia Andromeda" width="100%" loading="lazy">
+                            </a>
+                            <figcaption>Galáxia <br> Andromeda | 2026</figcaption>
+                        </figure>
+                    </div>
+                    <!-- Objeto 6 -->
+                    <div class="col-12 d-flex justify-content-center">
+                        <a id="Saiba mais" href="./produtos.html" aria-label="Ir para página de produtos"> Saiba
+                            mais</a>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+        <!-- Fim Destaque -->
+
+        <!-- Inicio Novidades -->
+        <section class="Novidades" id="novidades-mobile" aria-label="Novidades">
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-md-6">
+                        <section class="text-body" aria-label="Texto de Novidades">
+                            <h2>conheça as novidades do mundo Astronômico</h2>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam auctor, nisl eget
+                                ultricies
+                                tincidunt, nunc nisl aliquet nunc, vitae aliquam nisl nunc vitae nisl. Nullam auctor,
+                                nisl
+                                eget ultricies tincidunt, nunc nisl aliquet nunc, vitae aliquam nisl nunc vitae nisl.
+                            </p>
+                            <a class="btn-banner" href="#" target="_blank" rel="noopener noreferrer">Saiba mais</a>
+                        </section>
+                    </div>
+                    <div class="col-md-6">
+                        <figure>
+                            <img class="img-fluid" src="./img/novidades.png" alt="Novidades do mundo Astronômico"
+                                loading="lazy">
+                        </figure>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Fim Novidades -->
+
+        <!-- Inicio Galeria -->
+
+        <section class="galeria d-flex align-itens-center" aria-label="Galeria de imagens">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12">
+                        <div class="texto-galeria" aria-label="Introdução da Galeria">
+                            <h2>Conheça nossa Galeria</h2>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Natus, recusandae! Sit alias
+                                omnis
+                                neque aliquid aut! Quaerat repellendus sapiente, eaque magnam veritatis quasi animi
+                                repellat
+                                quo
+                                cumque fuga nihil eveniet.
+                            </p>
+
+                        </div>
+
+                        <!-- Inicio Imagem 1 -->
+                        <div class="gallery col-6 col-md-3">
+                            <img src="./img/galeria-01.png" class="img-fluid" alt="Imagem da Galeria 1" loading="lazy">
+
+                        </div>
+                        <!-- Fim Imagem 1 -->
+                        <!-- Inicio Imagem 2 -->
+                        <div class="gallery col-6 col-md-3">
+                            <img src="./img/galeria-02.png" class="img-fluid" alt="Imagem da Galeria 2" loading="lazy">
+
+                        </div>
+                        <!-- Fim Imagem 2 -->
+                        <!-- Inicio Imagem 3 -->
+                        <div class="gallery col-6 col-md-3">
+                            <img src="./img/galeria-03.png" class="img-fluid" alt="Imagem da Galeria 3" loading="lazy">
+
+                        </div>
+                        <!-- Fim Imagem 3 -->
+                        <!-- Inicio Imagem 4 -->
+                        <div class="gallery col-6 col-md-3">
+                            <img src="./img/galeria-04.png" class="img-fluid" alt="Imagem da Galeria 4" loading="lazy">
+
+                        </div>
+                        <!-- Fim Imagem 4 -->
+                        <!-- Inicio Imagem 5 -->
+                        <div class="gallery col-6 col-md-3">
+                            <img src="./img/galeria-05.png" class="img-fluid" alt="Imagem da Galeria 5" loading="lazy">
+
+                        </div>
+                        <!-- Fim Imagem 5 -->
+                        <!-- Inicio Imagem 6 -->
+                        <div class="gallery col-6 col-md-3">
+                            <img src="./img/galeria-06.png" class="img-fluid" alt="Imagem da Galeria 6" loading="lazy">
+
+                        </div>
+                        <!-- Fim Imagem 6 -->
+                        <!-- Inicio Imagem 7 -->
+                        <div class="gallery col-6 col-md-3">
+                            <img src="./img/galeria-07.png" class="img-fluid" alt="Imagem da Galeria 7" loading="lazy">
+
+                        </div>
+                        <!-- Fim Imagem 7 -->
+                        <!-- Inicio Imagem 8 -->
+                        <div class="gallery col-6 col-md-3">
+                            <img src="./img/galeria-08.png" class="img-fluid" alt="Imagem da Galeria 8" loading="lazy">
+
+                        </div>
+                        <!-- Fim Imagem 8 -->
+                        <!-- Inicio Imagem 9 -->
+                        <div class="gallery col-6 col-md-3">
+                            <img src="./img/galeria-09.png" class="img-fluid" alt="Imagem da Galeria 9" loading="lazy">
+
+                        </div>
+                        <!-- Fim Imagem 9 -->
+                        <!-- Inicio Imagem 10 -->
+                        <div class="gallery col-6 col-md-3">
+                            <img src="./img/galeria-10.png" class="img-fluid" alt="Imagem da Galeria 10" loading="lazy">
+
+                        </div>
+                        <!-- Fim Imagem 10 -->
+                        <!-- Inicio Imagem 11 -->
+                        <div class="gallery col-6 col-md-3">
+                            <img src="./img/galeria-11.png" class="img-fluid" alt="Imagem da Galeria 11" loading="lazy">
+
+                        </div>
+                        <!-- Fim Imagem 11 -->
+                        <!-- Inicio Imagem 12 -->
+                        <div class="gallery col-6 col-md-3">
+                            <img src="./img/galeria-12.png" class="img-fluid" alt="Imagem da Galeria 12" loading="lazy">
+
+                        </div>
+                        <!-- Fim Imagem 12 -->
+                    </div>
+                </div>
+        </section>
+        <!-- Fim Galeria -->
+        <!-- Whats - Botão Flutuante -->
+        <aside class="whatsapp" aria-label="Contato rapido via whatsapp">
+            <div class="container-gride logo-whats">
+                <a href="https://wa.link/x1zzbu1" target="_blank" rel="noopener noreferrer"
+                    aria-label="Entrar em contato via whatsapp">
+                    <img class="pulse" src="./img/whatsapp.png" alt="Logo do whatsapp">
+                </a>
+            </div>
+        </aside>
+        <!-- Whats - Botão Flutuante -->
+    </main>
+    <!-- Fim Conteudo Principal -->
+</body>
+<script type="text/javascript" src="./bootstrap/js/bootstrap.min.js"></script>
+
+</html>
